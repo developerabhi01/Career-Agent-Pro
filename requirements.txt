@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+websockets
+requests
+python-multipart
+pydantic
+aiohttp
+jinja2
+scikit-learn
+numpy
